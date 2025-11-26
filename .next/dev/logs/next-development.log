@@ -1,0 +1,1515 @@
+[00:00:09.412] Server  LOG      ✓ Ready in 6.9s
+[00:25:55.814] Server  LOG      ○ Compiling / ...
+[00:26:28.539] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:30.791] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:30.792] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:26:30.792] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764177845248}
+[00:26:50.660] Server  WARN     ⚠ Cross origin request detected from 192.168.1.178 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:26:52.506] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:52.506] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{lazyData:null, ...}}>
+                    <__next_viewport_boundary__>
+                    <Next.Metadata>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" suppressHydrationWarning={true}>
+                          <body
+                            className="poppins_307548c1-module__hM4dSa__className antialiased"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+-                           __processed_4a1f77d7-752d-4ecf-872b-20e0d71dceb3__="true"
+                          >
+                            ...
+                              <SegmentViewNode type="page" pagePath="page.tsx">
+                                <SegmentTrieNode>
+                                <HomePage>
+                                  <main className="min-h-scre...">
+                                    <Navbar>
+                                      <nav className="fixed top-...">
+                                        <div
+                                          className="container mx-auto px-4"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="flex items-center justify-between h-20"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <a href="#" className="flex items...">
+                                              <div
+                                                className="relative"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="w-10 h-10 rounded-full overflow-hidden relative shadow-[0..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 bg-red-500 rounded-full blur-md opacity-..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                              ...
+                                            <div
+                                              className="hidden md:flex items-center gap-8"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="flex items-center gap-3"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <Button variant="ghost" size="icon" onClick={function onClick} ...>
+                                                <button data-slot="button" className={"inline-f..."} ...>
+                                                  <div
+                                                    className="absolute inset-0 bg-red-500/0 group-hover:bg-red-500/10..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                              <Button className="hidden sm:...">
+                                                <button data-slot="button" className={"items-ce..."}>
+                                                  <span>
+                                                  <div
+                                                    className="absolute inset-0 bg-gradient-to-r from-red-600 to-red-5..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                              ...
+                                    <HeroSection>
+                                      <section className="relative m...">
+                                        <div
+                                          className="absolute inset-0 bg-gradient-to-br from-red-950/20 via-background..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute inset-0 bg-[linear-gradient(rgba(255,0,0,0.03)_1px,trans..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute top-1/4 left-1/4 w-64 h-64 bg-red-500/10 dark:bg-red-500..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-red-600/5 dark:bg-red-..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <FloatingNeonIcons>
+                                          <NeonTrendUp className="absolute w..." style={{top:"15%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-12 h-12 animate-float opacity-30"
+                                              style={{top:"15%",left:"5%"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <NeonCandlestick className="absolute w..." style={{top:"25%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-16 h-16 animate-float-reverse opac..."
+                                              style={{top:"25%",right:"8%",animationDelay:"1s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <NeonBarChart className="absolute w..." style={{top:"60%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-10 h-10 animate-float opacity-20"
+                                              style={{top:"60%",left:"3%",animationDelay:"2s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <NeonDollar className="absolute w..." style={{bottom:"20%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-14 h-14 animate-float-slow opacity-25"
+                                              style={{bottom:"20%",right:"5%",animationDelay:"0.5s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <NeonPercent className="absolute w..." style={{top:"40%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-8 h-8 animate-float-reverse opacit..."
+                                              style={{top:"40%",left:"8%",animationDelay:"1.5s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <NeonTrendDown className="absolute w..." style={{bottom:"35%", ...}}>
+                                            <div
+                                              className="neon-icon-pulse absolute w-10 h-10 animate-float opacity-20"
+                                              style={{bottom:"35%",left:"6%",animationDelay:"3s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                        <div
+                                          className="container relative z-10 px-4 mx-auto"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="grid lg:grid-cols-2 gap-12 items-center"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <div
+                                              className="space-y-8 animate-fade-in text-center lg:text-left"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="inline-flex items-center gap-2 px-4 py-2 rounded-full borde..."
+-                                               bis_skin_checked="1"
+                                              >
+                                              <h1>
+                                              <p>
+                                              <div
+                                                className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-s..."
+-                                               bis_skin_checked="1"
+                                              >
+                                            <div
+                                              className="relative h-[300px] md:h-[400px] lg:h-[450px] animate-fade-in"
+                                              style={{animationDelay:"0.3s"}}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="absolute inset-0 bg-gradient-to-br from-red-500/5 to-transp..."
+-                                               bis_skin_checked="1"
+                                              >
+                                              <div
+                                                className="absolute -inset-1 bg-gradient-to-r from-red-500/20 via-red-..."
+-                                               bis_skin_checked="1"
+                                              >
+                                              <div
+                                                className="relative h-full p-4 border border-red-500/20 rounded-2xl bg..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <Premium3DCandlesticks>
+                                                  <div
+                                                    className="relative w-full h-full"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="absolute inset-0 bg-gradient-to-t from-red-500/10 via..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <svg>
+                                                    <div
+                                                      className="absolute inset-0 flex items-end justify-around px-4 pb-8"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0s",animationFillMode:"forwards",bottom:"20px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"60px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.1s",animationFillMode:"forwards",bottom:"45px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"10px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"45px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"25px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.2s",animationFillMode:"forwards",bottom:"80px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"70px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.3s",animationFillMode:"forwards",bottom:"55px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"25px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"35px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"10px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.4s",animationFillMode:"forwards",bottom:"120px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"80px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.5s",animationFillMode:"forwards",bottom:"150px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"55px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.6s",animationFillMode:"forwards",bottom:"135px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"10px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"40px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-red-500"
+                                                          style={{height:"30px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.7s",animationFillMode:"forwards",bottom:"180px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"25px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"90px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"10px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.8s",animationFillMode:"forwards",bottom:"200px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"65px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative flex flex-col items-center animate-rise-up..."
+                                                        style={{animationDelay:"0.9s",animationFillMode:"forwards",bottom:"230px"}}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"20px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="w-4 md:w-6 rounded-sm relative bg-gradient-to-r f..."
+                                                          style={{height:"75px",boxShadow:"0 0 15px r...",transform:"perspectiv..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="w-0.5 bg-green-500"
+                                                          style={{height:"15px",boxShadow:"0 0 8px rg..."}}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                    <div
+                                                      className="absolute top-4 right-4 space-y-2"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="flex items-center gap-2 px-3 py-1 bg-green-500/20 b..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="w-2 h-2 bg-green-500 rounded-full shadow-[0_0_10p..."
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                      <div
+                                                        className="flex items-center gap-2 px-3 py-1 bg-zinc-800/80 bo..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"10%",top:"20%",animationDelay:"0s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"22%",top:"45%",animationDelay:"0.3s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"34%",top:"70%",animationDelay:"0.6s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"46%",top:"20%",animationDelay:"0.89999999...",boxShadow:"0 0 6p..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"58%",top:"45%",animationDelay:"1.2s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"70%",top:"70%",animationDelay:"1.5s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"82%",top:"20%",animationDelay:"1.79999999...",boxShadow:"0 0 6p..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute w-1 h-1 bg-red-500 rounded-full opacity-60 a..."
+                                                      style={{left:"94%",top:"45%",animationDelay:"2.1s",boxShadow:"0 0 6px rg..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                        <div
+                                          className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-backg..."
+-                                         bis_skin_checked="1"
+                                        >
+                                    <AboutSection>
+                                      <section id="about" className="py-24 bg-g...">
+                                        <div
+                                          className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-24 bg-gradient-to..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute top-1/2 left-10 w-32 h-32 bg-red-500/10 rounded-full blu..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute bottom-1/4 right-10 w-48 h-48 bg-red-600/10 rounded-full..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="max-w-4xl mx-auto text-center space-y-6"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <h2>
+                                            <p>
+                                            <div
+                                              className="grid grid-cols-2 md:grid-cols-4 gap-8 pt-12"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="space-y-2 animate-fade-in group"
+                                                style={{animationDelay:"0ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="text-4xl md:text-5xl font-bold text-red-500 neon-text gro..."
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 50+
+                                                <div
+                                                  className="text-sm text-muted-foreground uppercase tracking-wider"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Students
+                                              <div
+                                                className="space-y-2 animate-fade-in group"
+                                                style={{animationDelay:"100ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="text-4xl md:text-5xl font-bold text-red-500 neon-text gro..."
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 95%
+                                                <div
+                                                  className="text-sm text-muted-foreground uppercase tracking-wider"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Success Rate
+                                              <div
+                                                className="space-y-2 animate-fade-in group"
+                                                style={{animationDelay:"200ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="text-4xl md:text-5xl font-bold text-red-500 neon-text gro..."
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 24/7
+                                                <div
+                                                  className="text-sm text-muted-foreground uppercase tracking-wider"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Support
+                                              <div
+                                                className="space-y-2 animate-fade-in group"
+                                                style={{animationDelay:"300ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="text-4xl md:text-5xl font-bold text-red-500 neon-text gro..."
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 100+
+                                                <div
+                                                  className="text-sm text-muted-foreground uppercase tracking-wider"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Lessons
+                                    <FeaturesSection>
+                                      <section id="features" className="py-24 bg-b...">
+                                        <div
+                                          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="text-center mb-16"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"0ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500/10 w-14 h-14 rounded-lg flex items-center just..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"100ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500/10 w-14 h-14 rounded-lg flex items-center just..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"200ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500/10 w-14 h-14 rounded-lg flex items-center just..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"300ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500/10 w-14 h-14 rounded-lg flex items-center just..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                    <TestimonialsSection>
+                                      <section className="py-24 bg-g...">
+                                        <div
+                                          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="text-center mb-16"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"0ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex gap-1 mb-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <p>
+                                                <div
+                                                  className="flex items-center gap-3"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <img>
+                                                  <div
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="font-semibold text-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     Michael Chen
+                                                    <div
+                                                      className="text-sm text-muted-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     New Trader
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"150ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex gap-1 mb-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <p>
+                                                <div
+                                                  className="flex items-center gap-3"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <img>
+                                                  <div
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="font-semibold text-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     Sarah Williams
+                                                    <div
+                                                      className="text-sm text-muted-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     Intermediate Trader
+                                            <Card>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"300ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex gap-1 mb-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <p>
+                                                <div
+                                                  className="flex items-center gap-3"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <img>
+                                                  <div
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="font-semibold text-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     David Rodriguez
+                                                    <div
+                                                      className="text-sm text-muted-foreground"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     Part-Time Trader
+                                    <WhyChooseSection>
+                                      <section className="py-24 bg-b...">
+                                        <div
+                                          className="container px-4 mx-auto"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="max-w-4xl mx-auto"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <h2>
+                                            <p>
+                                            <div
+                                              className="grid md:grid-cols-2 gap-4"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"0ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"50ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"100ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"150ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"200ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"250ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"300ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="flex items-start gap-3 p-4 rounded-lg bg-card/50 border bor..."
+                                                style={{animationDelay:"350ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="bg-red-500 rounded-full p-1 mt-0.5 flex-shrink-0"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                    <StudentResultsSection>
+                                      <section className="py-24 bg-g...">
+                                        <div
+                                          className="absolute top-10 left-10 opacity-20"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute bottom-10 right-10 opacity-20 rotate-180"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="text-center mb-16"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="relative max-w-4xl mx-auto"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <Button>
+                                            <Button>
+                                            <div
+                                              className="overflow-hidden"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex transition-transform duration-500 ease-out"
+                                                style={{transform:"translateX..."}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="w-full flex-shrink-0 px-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <Card className="bg-card/80..." style={{...}}>
+                                                    <div
+                                                      data-slot="card"
+                                                      className="text-card-foreground flex flex-col gap-6 rounded-xl b..."
+                                                      style={{boxShadow:"0 0 30px r..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="absolute inset-0 opacity-0 group-hover:opacity-100 ..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="absolute inset-0 bg-gradient-to-r from-red-500/10..."
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative z-10 flex flex-col md:flex-row items-cente..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="relative"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow..."
+                                                            style={{boxShadow:"0 0 25px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="absolute -bottom-2 -right-2 bg-green-500 text-w..."
+                                                            style={{boxShadow:"0 0 15px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           +340%
+                                                        <div
+                                                          className="flex-1 text-center md:text-left"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <h3>
+                                                          <p>
+                                                          <div
+                                                            className="inline-flex items-center gap-2 px-4 py-2 bg-mut..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                <div
+                                                  className="w-full flex-shrink-0 px-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <Card className="bg-card/80..." style={{...}}>
+                                                    <div
+                                                      data-slot="card"
+                                                      className="text-card-foreground flex flex-col gap-6 rounded-xl b..."
+                                                      style={{boxShadow:"0 0 30px r..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="absolute inset-0 opacity-0 group-hover:opacity-100 ..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="absolute inset-0 bg-gradient-to-r from-red-500/10..."
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative z-10 flex flex-col md:flex-row items-cente..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="relative"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow..."
+                                                            style={{boxShadow:"0 0 25px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="absolute -bottom-2 -right-2 bg-green-500 text-w..."
+                                                            style={{boxShadow:"0 0 15px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           +215%
+                                                        <div
+                                                          className="flex-1 text-center md:text-left"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <h3>
+                                                          <p>
+                                                          <div
+                                                            className="inline-flex items-center gap-2 px-4 py-2 bg-mut..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                <div
+                                                  className="w-full flex-shrink-0 px-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <Card className="bg-card/80..." style={{...}}>
+                                                    <div
+                                                      data-slot="card"
+                                                      className="text-card-foreground flex flex-col gap-6 rounded-xl b..."
+                                                      style={{boxShadow:"0 0 30px r..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="absolute inset-0 opacity-0 group-hover:opacity-100 ..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="absolute inset-0 bg-gradient-to-r from-red-500/10..."
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative z-10 flex flex-col md:flex-row items-cente..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="relative"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow..."
+                                                            style={{boxShadow:"0 0 25px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="absolute -bottom-2 -right-2 bg-green-500 text-w..."
+                                                            style={{boxShadow:"0 0 15px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           +520%
+                                                        <div
+                                                          className="flex-1 text-center md:text-left"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <h3>
+                                                          <p>
+                                                          <div
+                                                            className="inline-flex items-center gap-2 px-4 py-2 bg-mut..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                <div
+                                                  className="w-full flex-shrink-0 px-4"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <Card className="bg-card/80..." style={{...}}>
+                                                    <div
+                                                      data-slot="card"
+                                                      className="text-card-foreground flex flex-col gap-6 rounded-xl b..."
+                                                      style={{boxShadow:"0 0 30px r..."}}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="absolute inset-0 opacity-0 group-hover:opacity-100 ..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="absolute inset-0 bg-gradient-to-r from-red-500/10..."
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <div
+                                                        className="relative z-10 flex flex-col md:flex-row items-cente..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="relative"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow..."
+                                                            style={{boxShadow:"0 0 25px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="absolute -bottom-2 -right-2 bg-green-500 text-w..."
+                                                            style={{boxShadow:"0 0 15px r..."}}
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           +180%
+                                                        <div
+                                                          className="flex-1 text-center md:text-left"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <h3>
+                                                          <p>
+                                                          <div
+                                                            className="inline-flex items-center gap-2 px-4 py-2 bg-mut..."
+-                                                           bis_skin_checked="1"
+                                                          >
+                                            <div
+                                              className="flex justify-center gap-2 mt-8"
+-                                             bis_skin_checked="1"
+                                            >
+                                    <InsideAcademySection>
+                                      <section className="py-24 bg-b...">
+                                        <div
+                                          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60..."
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="text-center mb-16"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"0ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"100ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"200ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"300ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"400ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}} ...>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"500ms",boxShadow:"none"}}
+                                                onMouseEnter={function onMouseEnter}
+                                                onMouseLeave={function onMouseLeave}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="mb-4 relative"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="w-14 h-14 rounded-xl bg-red-500/10 flex items-center ju..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <h3>
+                                                <p>
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-r from-transparent via-wh..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                    <TradingToolsSection>
+                                      <section className="py-24 bg-g...">
+                                        <div
+                                          className="absolute top-20 right-20 opacity-30"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="absolute bottom-20 left-20 opacity-30"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="container px-4 mx-auto relative z-10"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="text-center mb-16"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <Card className="group bg-c..." style={{...}}>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"0ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-bl..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transi..."
+                                                  style={{boxShadow:"inset 0 0 ..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="relative z-10"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="mb-6 relative inline-block"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500/..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute inset-0 rounded-2xl border border-red-500/30..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  ...
+                                                <div
+                                                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r fro..."
+                                                  style={{boxShadow:"0 0 15px r..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}}>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"100ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-br from-green-500/20 to-g..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transi..."
+                                                  style={{boxShadow:"inset 0 0 ..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="relative z-10"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="mb-6 relative inline-block"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500/..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute inset-0 rounded-2xl border border-red-500/30..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  ...
+                                                <div
+                                                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r fro..."
+                                                  style={{boxShadow:"0 0 15px r..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}}>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"200ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transi..."
+                                                  style={{boxShadow:"inset 0 0 ..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="relative z-10"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="mb-6 relative inline-block"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500/..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute inset-0 rounded-2xl border border-red-500/30..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  ...
+                                                <div
+                                                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r fro..."
+                                                  style={{boxShadow:"0 0 15px r..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}}>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"300ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transi..."
+                                                  style={{boxShadow:"inset 0 0 ..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="relative z-10"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="mb-6 relative inline-block"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500/..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute inset-0 rounded-2xl border border-red-500/30..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  ...
+                                                <div
+                                                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r fro..."
+                                                  style={{boxShadow:"0 0 15px r..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                            <Card className="group bg-c..." style={{...}}>
+                                              <div
+                                                data-slot="card"
+                                                className="text-card-foreground flex flex-col gap-6 rounded-xl border ..."
+                                                style={{animationDelay:"400ms"}}
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-cy..."
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transi..."
+                                                  style={{boxShadow:"inset 0 0 ..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="relative z-10"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="mb-6 relative inline-block"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500/..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="absolute inset-0 rounded-2xl border border-red-500/30..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  ...
+                                                <div
+                                                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r fro..."
+                                                  style={{boxShadow:"0 0 15px r..."}}
+-                                                 bis_skin_checked="1"
+                                                >
+                                          <div
+                                            className="mt-16 text-center"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <div
+                                              className="inline-flex items-center gap-3 px-6 py-3 bg-zinc-900/80 borde..."
+-                                             bis_skin_checked="1"
+                                            >
+                                    <Footer>
+                                      <footer className="bg-backgro...">
+                                        <div
+                                          className="container px-4 mx-auto"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="grid md:grid-cols-3 gap-12 mb-12"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <div
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+-                                             bis_skin_checked="1"
+                                            >
+                                              <h4>
+                                              <div
+                                                className="space-y-3"
+-                                               bis_skin_checked="1"
+                                              >
+                                            <div
+-                                             bis_skin_checked="1"
+                                            >
+                                              <h4>
+                                              <div
+                                                className="flex gap-4"
+-                                               bis_skin_checked="1"
+                                              >
+                                          <div
+                                            className="pt-8 border-t border-border text-center text-muted-foreground"
+-                                           bis_skin_checked="1"
+                                          >
+                            ...
+                  ...
+
+[00:26:58.121] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:58.121] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:26:58.121] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.178:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.1.178:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764177872724}
+[00:30:19.855] Server  LOG      ✓ Compiled in 1104ms
